@@ -1,6 +1,8 @@
 # Two-Morning Mademoiselle
 
-[![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![make.fun · u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/moraclem/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/moraclem/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 A beginner-friendly DIY spray that recreates the Coco Mademoiselle
 shape from its public notes: Sicilian orange and bergamot over May
@@ -9,10 +11,10 @@ white musk. The twist is in the timing — only half the citrus goes in
 on day one. The base and heart rest overnight so the rose can settle
 into the musk, then the second half of the orange and bergamot is
 added the next morning, keeping the opening bright instead of letting
-it fade into the base overnight. Everything is measured in drops,
-uses one small spray bottle and ordinary dropper oils (lychee and
-white musk as fragrance oils), and is ready to wear the next day —
-an afternoon of mixing, a night of rest, one morning top-up.
+it fade into the base overnight. All measures are in drops, so one small spray bottle and a set of
+ordinary dropper oils are enough (lychee and white musk as fragrance
+oils). Mix it in an afternoon, let it rest overnight, top up the
+citrus in the morning, and it is ready to wear that same day.
 
 ## Run
 
